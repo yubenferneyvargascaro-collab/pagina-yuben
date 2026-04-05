@@ -1,106 +1,118 @@
-@import url('https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap');
-@import url('https://fonts.googleapis.com/css2?family=Chelsea+Market&display=swap');
+/* Importación de fuentes */
 
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Oswald:wght@500&family=Roboto:wght@400&display=swap');
 body {
-    font-family: 'Dancing Script', cursive;
-    background: #252121;
+    font-family: 'Roboto', sans-serif;
+    /* Imagen de fondo de alta calidad acorde a motos */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1558981403-c5f9899a28bc?q=80&w=1920');
+    background-size: cover;
     background-attachment: fixed;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
 }
 
 h1 {
-    font-family: 'Dancing Script', cursive;
+    font-family: 'Montserrat', sans-serif;
     text-align: center;
-    font-size: 3em;
+    font-size: 2.5em;
     color: #fff;
-    font-weight: 100;
+    text-transform: uppercase;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
 }
 
 .row {
-    background-image: url(../img/login.jpg);
-    /*Se agrega una imagen de fondo para el
-ingreso.html*/
-    background-size: cover;
-    width: 420px;
-    height: 450px;
-    padding: 10px;
+    background-color: rgba(0, 0, 0, 0.85);
+    /* Fondo oscuro semitransparente */
+    width: 400px;
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.6);
+    border-top: 5px solid #DB9F16;
+    /* Color naranja/oro de tu menú */
     margin: auto;
-    /*border-top: 7px solid #e42148;*/
 }
 
-.form-p {
-    padding: 5px;
-}
-
-/*input[type="text"],
-input[type="password"]
-Lo escrito anteriormente es lo mismo que decir .text*/
 .text {
     display: block;
-    width: 85%;
+    width: 100%;
     border: none;
-    border-bottom: solid 1px #fff;
-    padding: 1em;
-    font-size: 1em;
-    font-family: 'Chelsea Market', cursive;
+    border-bottom: solid 2px #fff;
+    padding: 12px;
+    font-size: 16px;
+    font-family: 'Oswald', sans-serif;
     color: #fff;
-    margin: 35px 0 0;
-    margin-left: 8px;
+    margin-bottom: 30px;
     outline: none;
-    -webkit-transition: all 0.3s cubic-bezier(0.64, 0.09, 0.08, 1);
-    transition: all 0.3s cubic-bezier(0.64, 0.09, 0.08, 1);
     background-color: transparent;
+    transition: all 0.3s ease;
 }
 
-/*::seudoelemento, el placeholder es la indicación que esta
-interna en el input donde ingresan los datos*/
-::-webkit-input-placeholder {
-    color: #fff;
-    font-family: 'Dosis', sans-serif;
+.text:focus {
+    border-bottom: solid 2px #DB9F16;
+}
+
+
+/* Color del texto de ayuda (placeholder) */
+
+::placeholder {
+    color: rgba(255, 255, 255, 0.6);
+    font-family: 'Oswald', sans-serif;
 }
 
 input[type="submit"] {
-    font-size: 1em;
+    font-size: 1.2em;
     background-color: #DB9F16;
-    color: #fff;
-    font-family: 'Chelsea Market', cursive;
+    color: #000;
+    font-family: 'Oswald', sans-serif;
+    font-weight: bold;
     width: 100%;
     height: 50px;
-
     outline: none;
     border: none;
-    /*cursor: pointer;*/
-    margin: 3em 0;
-    -webkit-transition: 0.5s all;
-    -ms-transition: 0.5s all;
-    transition: 0.5s all;
-    text-align: center;
-    letter-spacing: 1px;
+    cursor: pointer;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    transition: 0.4s all;
+    text-transform: uppercase;
 }
 
 input[type="submit"]:hover {
-    background-color: black;
-    -webkit-tranform: translateY(9px);
-    -ms-tranform: translateY(9px);
-    -o-tranform: translateY(9px);
-    transform: translateY(9px);
+    background-color: #fff;
+    color: #000;
+    transform: scale(1.02);
 }
 
-.form-p {
-    margin-top: 5px;
-    font-size: 1.1em;
-    color: #fff;
-    letter-spacing: 3px;
-    text-align: center;
-}
-
+.form-p p,
 .form-p a {
-    color: #fff;
+    font-size: 0.9em;
+    color: #bbb;
     text-decoration: none;
-    -webkit-transition: .5s all;
-    -ms-transition: .5s all;
-    transition: .5s all;
+    transition: 0.3s;
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 1px;
 }
 
 .form-p a:hover {
-    color: #1abc9c;
+    color: #DB9F16;
+}
+
+.btn-volver {
+    display: inline-block;
+    margin-top: 20px;
+    border: 1px solid #555;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 12px !important;
+}
+
+.btn-volver:hover {
+    border-color: #DB9F16;
+    background: rgba(219, 159, 22, 0.1);
 }
